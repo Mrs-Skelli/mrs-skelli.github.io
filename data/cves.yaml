@@ -1,6 +1,25 @@
 # CVE inventory — CVEs found or assigned to Mrs Skelli.
 # All fields render as escaped text. External URLs open with noopener.
 
+- id: CVE-2026-151920
+  date: "2026-12-14"
+  date_display: "14 Dec 2026"
+  product: "ARTEX"
+  vendor: "BaaRai"
+  affected: "<= 0.7.0"
+  fixed: "0.7.1"
+  title: "Archive Journal Root File Write"
+  cwe: "CWE-22"
+  cvss: "8.7"
+  severity: high
+  role: finder
+  tag: artex
+  weight: 1
+  blurb: A crafted archive staging journal could make the root ARTEX server write an attacker-controlled file outside its workspace. I reported and reproduced the issue in v0.7.0; the maintainer published the advisory, and v0.7.1 is listed as patched.
+  cve_url: https://www.cve.org/CVERecord?id=CVE-2026-151920
+  advisory_url: https://github.com/BaaRai/ARTEX/security/advisories/GHSA-fqvh-fxhq-4wxf
+  writeup_url: /posts/blog/artex-archive-journal-disclosure/
+
 - id: CVE-2026-61969
   date: "2026-08-13"
   date_display: "13 Aug 2026"
@@ -14,7 +33,7 @@
   severity: critical
   role: finder
   tag: wordpress
-  weight: 1
+  weight: 2
   blurb: Unauthenticated SQL injection in the Listdom WordPress plugin through 5.6.0. Reported via the Patchstack Bug Bounty Program and assigned by Patchstack as CNA.
   cve_url: https://www.cve.org/CVERecord?id=CVE-2026-61969
   advisory_url: https://patchstack.com/database/wordpress/plugin/listdom/vulnerability/wordpress-listdom-plugin-5-6-0-sql-injection-vulnerability?_s_id=cve
@@ -33,7 +52,7 @@
   severity: high
   role: finder
   tag: gitblit
-  weight: 2
+  weight: 3
   blurb: CSTI in GitBlit's Angular front-end through 1.10.0. Disclosed after the 90-day window with no maintainer response. MITRE labeled it CSRF; the writeup documents why that classification is wrong.
   cve_url: https://www.cve.org/CVERecord?id=CVE-2026-36431
   advisory_url: ""
