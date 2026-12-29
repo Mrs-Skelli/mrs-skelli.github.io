@@ -53,7 +53,7 @@
   role: finder
   tag: gitblit
   weight: 3
-  blurb: CSTI in GitBlit's Angular front-end through 1.10.0. Disclosed after the 90-day window with no maintainer response. MITRE labeled it CSRF; the writeup documents why that classification is wrong.
-  cve_url: https://www.cve.org/CVERecord?id=CVE-2026-36431
+  blurb: Assigned CVE ID for client-side template injection in GitBlit's Angular front-end through 1.10.0. The public CVE record is not yet available; the writeup documents the vulnerability and the classification discrepancy in the assignment text.
+  cve_url: ""
   advisory_url: ""
   writeup_url: /posts/blog/cve-2026-36431/
